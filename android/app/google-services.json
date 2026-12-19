@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "358125085039",
+    "project_id": "agro-connect-app-2026",
+    "storage_bucket": "agro-connect-app-2026.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:358125085039:android:25f96b79660e9295a3489a",
+        "android_client_info": {
+          "package_name": "com.agroconnect.agro_connect"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDvk6Eb6sXLu3yH9mSFI6bOZgxS4p1WkOk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
